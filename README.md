@@ -1,14 +1,28 @@
-# 👋 Hey there
+# Krzysztof Borowiecki
 
-- 👋 My name is Krzysztof, I'm from Poland and I fell in love with Web3 technologies. I love creating stuff and learning new technologies and good practicies when it comes to Software Development
-- ✨ Want to support my creations? Check me out on [GitHub Sponsors](https://github.com/sponsors/chriserus) and [Patreon](https://www.patreon.com/chriserus)!
+```text
+$ whoami
+Senior Full-Stack Engineer
+Wrocław, Poland
+8+ years of commercial experience since 2018
+```
 
-# 🔧 What I do
-- 🌱 I’m currently learning and developing in web3 technologies, I like the idea of Blockchain based games
-- 🔭 I also love the idea of PWAs and I like how PWAs can excel web development to another level by making it easy for users to come back to the web app, make it work smoothly and to have capabilities of native apps
-- 💬 I really liked the idea of Open Source software and like to contribute in such projects from time to time
-- :clapper: I sometimes stream code, so come and check out my work! [Twitch](https://www.twitch.tv/chriserus)
-- 📫 How to reach me: [Twitter](https://twitter.com/Chriserus) [Discord](https://discordapp.com/users/205022833368236032) [LinkedIn](https://www.linkedin.com/in/krzysztof-borowiecki/) [Instagram](https://www.instagram.com/borokrzysztof/)
+Builds backends and web apps with Java/Spring Boot and React/TypeScript, plus cloud and backend systems, smart contracts and Web3 tooling. Uses AI-assisted engineering workflows and coding agents, and runs a self-hosted smart home with Home Assistant, ESPHome, and local hardware.
+
+**Portfolio:** [chriserus.com](https://chriserus.com)
+
+## Selected work
+
+- [Self-hosted Smart Home Platform](https://chriserus.com/work/smart-home/)
+- [Open-source Web3 & Blockchain Work](https://chriserus.com/work/web3/)
+
+## Links
+
+- [Portfolio](https://chriserus.com)
+- [LinkedIn](https://www.linkedin.com/in/krzysztof-borowiecki)
+- [X](https://x.com/Chriserus)
+
+Support my work on [GitHub Sponsors](https://github.com/sponsors/chriserus) and [Patreon](https://www.patreon.com/chriserus).
 
 # 📈 Stats
 
